@@ -33,3 +33,7 @@ Sin argumentos mide con 1, 2 y 4 hilos. Para usar otros valores:
 | `Resultado.java` | los tres conteos |
 
 Cada prueba se repite 10 veces (más 3 de calentamiento que no se cuentan) y se saca el promedio. La versión ampliada es el libro repetido 100 veces.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
